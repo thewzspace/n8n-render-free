@@ -1,4 +1,4 @@
-FROM n8nio/n8n:1.48.2
+FROM n8nio/n8n:1.66.0
 
 ENV N8N_PORT=5678
 ENV N8N_HOST=0.0.0.0
